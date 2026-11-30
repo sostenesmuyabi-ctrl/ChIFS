@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -45,7 +44,7 @@ label{font-weight:bold}
 <canvas id="sim2" width="320" height="130" style="background:rgba(0,0,0,0.25);border-radius:15px;width:100%;max-width:420px"></canvas>
 <p style="font-size:13px">👆 Live: Maths Graph y=2x+1 Drawing Itself + H2 + O2 Bubbling → H2O</p>
 <a class="btn" style="background:#facc15;color:#111;margin:10px auto;max-width:300px" href="#board">✏️ Try Interactive Board ↓</a>
-<a class="btn" style="background:#25D366;margin:10px auto;max-width:300px" href="#register">📝 REGISTER NOW - Automatic</a>
+<a class="btn" style="background:#25D366;margin:10px auto;max-width:300px" href="https://forms.gle/MByHLyVHRKSiY4bC6" target="_blank">📝 REGISTER NOW - Tap To Open Form</a>
 </div>
 
 <script>
@@ -57,7 +56,7 @@ function drawSim2(){y2.clearRect(0,0,c2.width,c2.height);y2.strokeStyle='white';
 
 <div class="card"><h2>📚 What We Offer</h2><p>✅ Notes + Past Papers + Answers<br>✅ NECTA & Cambridge Past Papers<br>✅ Interactive Boards + Live Simulations + Quizzes<br>✅ Automatic Registration + WhatsApp Support</p></div>
 
-<div class="card"><h2>💰 Prices</h2><div class="price-box"><div class="price"><h3>NECTA</h3><p>300 TSH</p><span>Form 1-4</span></div><div class="price"><h3>Cambridge</h3><p>500 TSH</p><span>Checkpoint - A-Level</span></div></div><p style="text-align:center"><b>Joining = FREE</b><br>Pay only for materials</p><a class="btn btn-blue" href="#register">📝 REGISTER NOW - Automatic</a><a class="btn" style="background:#f59e0b" href="#payment">💳 PAY NOW - See Payment Methods</a><a class="btn" style="background:#7c3aed" href="#board">✏️ GO TO INTERACTIVE BOARD</a></div>
+<div class="card"><h2>💰 Prices</h2><div class="price-box"><div class="price"><h3>NECTA</h3><p>300 TSH</p><span>Form 1-4</span></div><div class="price"><h3>Cambridge</h3><p>500 TSH</p><span>Checkpoint - A-Level</span></div></div><p style="text-align:center"><b>Joining = FREE</b><br>Pay only for materials</p><a class="btn btn-blue" href="https://forms.gle/MByHLyVHRKSiY4bC6" target="_blank">📝 REGISTER NOW - Tap To Open Form</a><a class="btn" style="background:#f59e0b" href="#payment">💳 PAY NOW - See Payment Methods</a><a class="btn" style="background:#7c3aed" href="#board">✏️ GO TO INTERACTIVE BOARD</a></div>
 
 <div class="card" id="payment" style="border:3px solid #facc15">
 <h2>💳 HOW TO PAY - Choose Your Method</h2>
@@ -91,4 +90,55 @@ function drawSim2(){y2.clearRect(0,0,c2.width,c2.height);y2.strokeStyle='white';
 <div style="text-align:center;margin-top:10px"><button class="toolbtn" style="background:#2563eb" onclick="saveBoard()">💾 Download My Drawing</button><a class="btn" style="background:#25D366;margin:10px 0" href="https://wa.me/255762168461?text=Hello%20ChIFS!%20I%20drew%20on%20the%20board.%20I%20will%20send%20screenshot.">📤 Send Drawing To Teacher</a></div>
 </div>
 
-<div class="card" id="liveboard"><h2>👩‍🏫 Live Class Board - For Lessons</h2><p>Teacher starts a live board, students join with link.</p><a class="btn btn-blue" href="https://excalidraw.com" target="_blank
+<div class="card" id="liveboard"><h2>👩‍🏫 Live Class Board - For Lessons</h2><p>Teacher starts a live board, students join with link.</p><a class="btn btn-blue" href="https://excalidraw.com" target="_blank">🎨 Open Excalidraw - Live Board</a><a class="btn" style="background:#0ea5e9" href="https://whiteboard.fi" target="_blank">📋 Open Whiteboard.fi - Class Board</a></div>
+
+<div class="card" id="quiz" style="border:3px solid #16a34a">
+<h2>🧠 Quiz Board - Try Now!</h2>
+<p><b>Q1. Physics:</b> Draw a ray diagram for a concave mirror.</p>
+<p><b>Q2. Maths:</b> Draw graph of y = 2x + 1</p>
+<p><b>Q3. Chemistry:</b> Draw structure of Water H2O</p>
+<p><b>Quick Quiz:</b> What is H2O?</p>
+<button class="toolbtn" style="background:#2563eb" onclick="checkQuiz('a')">A) Water</button>
+<button class="toolbtn" style="background:#2563eb" onclick="checkQuiz('b')">B) Salt</button>
+<button class="toolbtn" style="background:#2563eb" onclick="checkQuiz('c')">C) Oxygen</button>
+<p id="quizResult" style="font-weight:bold;text-align:center"></p>
+</div>
+
+<!-- REGISTRATION - OPENS FORM DIRECTLY -->
+<div class="card" id="register" style="border:3px solid #16a34a">
+<h2>📝 REGISTER NOW - Automatic</h2>
+<p style="text-align:center">Tap the green button below. Form will open. Fill it. You will be saved automatically. Then come back and pay.</p>
+<a class="btn" style="background:#16a34a;margin:10px 0;font-size:20px;padding:18px" href="https://forms.gle/MByHLyVHRKSiY4bC6" target="_blank">✅ OPEN REGISTRATION FORM →</a>
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdqc_iAdh8ppmbJDpDlz2dOPwu3DysjvFZIRa0rN-VyeKVuag/viewform?embedded=true" width="100%" height="800" style="border:2px solid #16a34a;border-radius:10px;background:white">Loading... If form doesn't show, tap OPEN REGISTRATION FORM above.</iframe>
+<p style="text-align:center">After submitting, come back here:</p>
+<a class="btn" style="background:#f59e0b;margin:5px 0" href="#payment">💳 GO TO PAYMENT →</a>
+</div>
+
+<a class="btn" href="https://wa.me/255762168461?text=Hello%20ChIFS!%20I%20want%20to%20join.">💬 Chat On WhatsApp - 0762 168 461</a>
+
+<div class="footer"><b>ChIFS - Learn Smarter</b><br>Website: https://sostenesmuyabi-ctrl.github.io/chifs/<br>WhatsApp: 0762 168 461<br>M-Pesa: 0762 168 461 | Equity: 3012111342900 | CRDB: 10298829555<br>Name: MUYABI MKANJABI SOSTENES<br>© 2026 ChIFS - All Rights Reserved. Copying Prohibited.</div>
+
+<script>
+function paid(){let m=document.getElementById('paymethod').value;let a=document.getElementById('payamount').value;let msg="Hello ChIFS! I HAVE PAID.\nMethod: "+m+"\nAmount: "+a+"\nI will send screenshot now. Please send me materials.";window.open("https://wa.me/255762168461?text="+encodeURIComponent(msg));}
+function checkQuiz(ans){let r=document.getElementById('quizResult');if(ans==='a'){r.innerHTML='✅ Correct! H2O = Water. Well done!';r.style.color='green';}else{r.innerHTML='❌ Try again! Hint: We drink it every day.';r.style.color='red';}}
+let canvas=document.getElementById('myBoard');let ctx=canvas.getContext('2d');let drawing=false;let color='black';let size=3;
+function setColor(c){color=c;}function setSize(s){size=s;}function clearBoard(){ctx.clearRect(0,0,canvas.width,canvas.height);}
+function saveBoard(){let a=document.createElement('a');a.download='chifs-drawing.png';a.href=canvas.toDataURL();a.click();}
+function getPos(e){let r=canvas.getBoundingClientRect();let x=(e.touches?e.touches[0].clientX:e.clientX)-r.left;let y=(e.touches?e.touches[0].clientY:e.clientY)-r.top;return {x:x*canvas.width/r.width,y:y*canvas.height/r.height};}
+canvas.addEventListener('mousedown',e=>{drawing=true;let p=getPos(e);ctx.beginPath();ctx.moveTo(p.x,p.y);});
+canvas.addEventListener('mousemove',e=>{if(!drawing)return;let p=getPos(e);ctx.strokeStyle=color;ctx.lineWidth=size;ctx.lineCap='round';ctx.lineTo(p.x,p.y);ctx.stroke();});
+canvas.addEventListener('mouseup',()=>drawing=false);canvas.addEventListener('mouseleave',()=>drawing=false);
+canvas.addEventListener('touchstart',e=>{drawing=true;let p=getPos(e);ctx.beginPath();ctx.moveTo(p.x,p.y);},{passive:true});
+canvas.addEventListener('touchmove',e=>{if(!drawing)return;let p=getPos(e);ctx.strokeStyle=color;ctx.lineWidth=size;ctx.lineCap='round';ctx.lineTo(p.x,p.y);ctx.stroke();},{passive:true});
+canvas.addEventListener('touchend',()=>drawing=false);
+</script>
+<script>
+document.addEventListener('contextmenu', e=>{ e.preventDefault(); alert('© ChIFS - Copying is disabled. Please Register to get materials.'); });
+document.addEventListener('copy', e=>{ e.preventDefault(); alert('© ChIFS - Copying is disabled.'); });
+document.addEventListener('cut', e=>{ e.preventDefault(); });
+document.addEventListener('dragstart', e=>{ e.preventDefault(); });
+document.addEventListener('keydown', e=>{ if((e.ctrlKey||e.metaKey) && ['c','x','s','p','u','a'].includes(e.key.toLowerCase())){ if(e.target.tagName==='INPUT' || e.target.tagName==='SELECT' || e.target.tagName==='TEXTAREA') return; e.preventDefault(); alert('© ChIFS - This action is blocked.'); } if(e.key==='F12' || (e.ctrlKey && e.shiftKey && ['I','J','C'].includes(e.key.toUpperCase()))){ e.preventDefault(); alert('© ChIFS - Protected'); }});
+</script>
+<div style="position:fixed;bottom:5px;right:5px;background:rgba(0,0,0,0.6);color:white;padding:4px 8px;border-radius:10px;font-size:11px;z-index:9999">© ChIFS - MUYABI MKANJABI SOSTENES</div>
+</body>
+</html>
