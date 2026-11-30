@@ -151,5 +151,29 @@ Then Pay 300 TSH NECTA / 500 TSH Cambridge
 M-Pesa: 0762 168 461
 WhatsApp: 0762 168 461
 </html>
+# ChIFS - Learn Smarter
+Physics • Chemistry • Biology • Maths
+
+Website: https://sostenesmuyabi-ctrl.github.io/ChIFS/
+
+## 👩🏾‍🏫 FOR TEACHERS ONLY
+
+Teachers can Join ChIFS, Add Materials & Teach Online.
+
+**Teacher Page:** https://sostenesmuyabi-ctrl.github.io/ChIFS/teachers.html
+
+### 1. Register As Teacher
+Fill Form: https://docs.google.com/forms/d/e/1FAIpQLSeF5Ax4IDKTTSJlneLhY3kU9m9j4xWZGj4gWNXwTZcXFVU3QQ/viewform
+
+You will get Teacher Code e.g. TEACHER-001 on WhatsApp within 24h.
+
+### 2. Upload Material / Resource
+For Approved Teachers Only:
+https://docs.google.com/forms/d/e/1FAIpQLSc6TVs6vQIJDDUJPUGaUo2bTM5a6YChGXZHGhc65D3kPjn3xw/viewform
+
+Upload PDF, Notes, Quiz, Past Paper.
+
+### 3. Teach Online Live
+Live Class Link: https://meet.jit.si/ChIFS-Class
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1e3a8a">
