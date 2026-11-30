@@ -151,3 +151,5 @@ Then Pay 300 TSH NECTA / 500 TSH Cambridge
 M-Pesa: 0762 168 461
 WhatsApp: 0762 168 461
 </html>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1e3a8a">
