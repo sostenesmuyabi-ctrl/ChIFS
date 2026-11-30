@@ -145,50 +145,43 @@ document.addEventListener('keydown', e=>{ if((e.ctrlKey||e.metaKey) && ['c','x',
 <html><head><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Teachers - ChIFS</title>
 <style>body{font-family:Arial;padding:15px;background:#f0f9ff;text-align:center}
-.card{background:white;padding:15px;border-radius:12px;margin:12px 0;box-shadow:0 2px 8px #ddd}
-button{background:#1e3a8a;color:white;padding:14px;border:none;border-radius:8px;width:100%;font-size:16px;margin:5px 0}
-iframe{width:100%;height:850px;border:none;border-radius:10px;background:#fff}
-.tab{background:#e0e7ff;padding:12px;border-radius:8px;font-weight:bold;margin-bottom:10px}</style>
+.card{background:white;padding:20px;border-radius:12px;margin:12px 0;box-shadow:0 2px 8px #ddd}
+button{padding:16px;border:none;border-radius:10px;width:100%;font-size:17px;font-weight:bold;color:white;margin:8px 0}
+a{text-decoration:none}</style>
 </head><body>
 <h1>👩🏾‍🏫 ChIFS For Teachers</h1>
 <p>Join, Add Materials, Teach Online & Earn</p>
 
 <div class="card">
-<div class="tab">1. REGISTER AS TEACHER</div>
-<p>Fill below. You will get your Teacher Code on WhatsApp within 24h.</p>
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeF5Ax4IDKTTSJlneLhY3kU9m9j4xWZGj4gWNXwTZcXFVU3QQ/viewform?embedded=true">Loading…</iframe>
+<h2>1. REGISTER AS TEACHER</h2>
+<p>Tap button below to open Registration Form. Fill it, then we send you Teacher Code on WhatsApp.</p>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSeF5Ax4IDKTTSJlneLhY3kU9m9j4xWZGj4gWNXwTZcXFVU3QQ/viewform" target="_blank"><button style="background:#1e3a8a">📝 OPEN REGISTRATION FORM →</button></a>
+<p style="font-size:13px;color:#666">If form doesn't open, copy this link to Chrome.</p>
 </div>
 
 <div class="card">
-<div class="tab" style="background:#dcfce7">2. ADD MATERIAL / RESOURCE</div>
-<p>For Approved Teachers Only. Upload PDF, Notes, Quiz, Past Paper.</p>
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc6TVs6vQIJDDUJPUGaUo2bTM5a6YChGXZHGhc65D3kPjn3xw/viewform?embedded=true">Loading…</iframe>
+<h2>2. ADD MATERIAL / RESOURCE</h2>
+<p>For Approved Teachers Only. Upload PDF, Notes, Quiz.</p>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSc6TVs6vQIJDDUJPUGaUo2bTM5a6YChGXZHGhc65D3kPjn3xw/viewform" target="_blank"><button style="background:#16a34a">📤 OPEN UPLOAD FORM →</button></a>
 </div>
 
 <div class="card">
-<div class="tab" style="background:#fee2e2">3. TEACH ONLINE LIVE</div>
-<p>Start a live class. Share link with your students.</p>
-<a href="https://meet.jit.si/ChIFS-Class" target="_blank"><button style="background:#dc2626">🎥 Start Live Class (Free - Jitsi)</button></a>
-<p>Class Link: <b>meet.jit.si/ChIFS-Class</b><br>Or use your own WhatsApp / Google Meet link.</p>
+<h2>3. TEACH ONLINE LIVE</h2>
+<a href="https://meet.jit.si/ChIFS-Class" target="_blank"><button style="background:#dc2626">🎥 START LIVE CLASS →</button></a>
+<p>Share: meet.jit.si/ChIFS-Class</p>
 </div>
 
 <div class="card">
-<div class="tab">✅ ALREADY REGISTERED?</div>
+<h2>✅ ALREADY REGISTERED?</h2>
 <input id="tcode" placeholder="e.g. TEACHER-001" style="width:90%;padding:12px;border:1px solid #ccc;border-radius:8px">
-<button onclick="checkT()">Login As Teacher</button>
+<button onclick="checkT()" style="background:#1e3a8a">Login</button>
 <p id="tmsg"></p>
 </div>
-
 <script>
 function checkT(){
   let c=document.getElementById('tcode').value.trim().toUpperCase();
-  if(c.startsWith("TEACHER-")){
-    document.getElementById('tmsg').innerHTML="✅ Welcome Teacher "+c+"! Scroll up to Section 2 to Upload Material.";
-  } else {
-    document.getElementById('tmsg').innerHTML="❌ Wrong code. Register in Section 1 first.";
-  }
+  if(c.startsWith("TEACHER-")){document.getElementById('tmsg').innerHTML="✅ Welcome "+c+"! Go to Section 2 to Upload."}
+  else{document.getElementById('tmsg').innerHTML="❌ Wrong code. Register in Section 1 first."}
 }
 </script>
 </body></html>
-<link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#1e3a8a">
