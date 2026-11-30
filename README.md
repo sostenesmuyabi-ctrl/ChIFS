@@ -50,6 +50,53 @@ label{font-weight:bold}
 </div>
 <p style="text-align:center"><b>Joining = FREE</b><br>Pay only for materials</p>
 <a class="btn btn-blue" href="#register">📝 REGISTER NOW - Join Free</a>
+<a class="btn" style="background:#f59e0b" href="#payment">💳 PAY NOW - See Payment Methods</a>
+</div>
+
+<!-- PAYMENT SECTION -->
+<div class="card" id="payment" style="border:3px solid #facc15">
+<h2>💳 HOW TO PAY - Choose Your Method</h2>
+<p style="text-align:center">Step 1: Pay &nbsp; Step 2: Send Screenshot on WhatsApp &nbsp; Step 3: Get Materials</p>
+
+<div style="background:#fefce8;padding:15px;border-radius:10px;margin:10px 0">
+<h3 style="margin:0;color:#dc2626">📱 1. M-PESA (Vodacom)</h3>
+<p><b>Number:</b> 0762 168 461<br>
+<b>Name:</b> MUYABI MKANJABI SOSTENES<br>
+<b>Amount:</b> 300 TSH NECTA / 500 TSH Cambridge</p>
+<p><b>How:</b> M-Pesa > Send Money > Enter Number > Enter Amount > Send</p>
+</div>
+
+<div style="background:#eef2ff;padding:15px;border-radius:10px;margin:10px 0">
+<h3 style="margin:0;color:#1e3a8a">🏦 2. EQUITY BANK</h3>
+<p><b>Account Number:</b> 3012111342900<br>
+<b>Name:</b> MUYABI MKANJABI SOSTENES<br>
+<b>Amount:</b> 300 TSH NECTA / 500 TSH Cambridge</p>
+<p><b>How:</b> Equity App > Send to Account > Enter 3012111342900</p>
+</div>
+
+<div style="background:#ecfdf5;padding:15px;border-radius:10px;margin:10px 0">
+<h3 style="margin:0;color:#047857">🏦 3. CRDB BANK</h3>
+<p><b>Account Number:</b> 10298829555<br>
+<b>Name:</b> MUYABI MKANJABI SOSTENES<br>
+<b>Amount:</b> 300 TSH NECTA / 500 TSH Cambridge</p>
+<p><b>How:</b> CRDB App / SimBanking > Transfer > Enter 10298829555</p>
+</div>
+
+<label>Which Method Did You Use?</label>
+<select id="paymethod">
+<option>M-Pesa - 0762 168 461</option>
+<option>Equity Bank - 3012111342900</option>
+<option>CRDB Bank - 10298829555</option>
+</select>
+
+<label>Amount You Paid (TSH)</label>
+<select id="payamount">
+<option>300 TSH - NECTA</option>
+<option>500 TSH - Cambridge</option>
+</select>
+
+<button onclick="paid()" style="width:100%;background:#16a34a;color:white;padding:15px;border:none;border-radius:10px;font-size:18px;font-weight:bold;margin-top:10px">✅ I HAVE PAID - SEND SCREENSHOT ON WHATSAPP →</button>
+<p style="text-align:center;font-size:13px">After clicking, WhatsApp will open. Attach your payment screenshot there.</p>
 </div>
 
 <div class="card" id="materials">
@@ -75,56 +122,4 @@ label{font-weight:bold}
 <label>Curriculum</label>
 <select id="curriculum">
 <option>NECTA</option>
-<option>Cambridge</option>
-</select>
-
-<label>Form / Level</label>
-<select id="form">
-<option>Form 1</option>
-<option>Form 2</option>
-<option>Form 3</option>
-<option>Form 4</option>
-<option>Checkpoint</option>
-<option>IGCSE</option>
-<option>A-Level</option>
-</select>
-
-<label>Subjects</label>
-<select id="subjects">
-<option>All 4 - Physics, Chemistry, Biology, Maths</option>
-<option>Physics Only</option>
-<option>Chemistry Only</option>
-<option>Biology Only</option>
-<option>Mathematics Only</option>
-</select>
-
-<button onclick="register()" style="width:100%;background:#25D366;color:white;padding:15px;border:none;border-radius:10px;font-size:18px;font-weight:bold;margin-top:10px">REGISTER ON WHATSAPP →</button>
-
-<p style="text-align:center;font-size:14px;margin-top:10px">After registering, pay 300 TSH NECTA / 500 TSH Cambridge<br><b>M-Pesa:</b> 0762 168 461<br><b>Equity:</b> MUYABI MKANJABI SOSTENES</p>
-</div>
-
-<a class="btn" href="https://wa.me/255762168461?text=Hello%20ChIFS!%20I%20want%20to%20join.">💬 Chat On WhatsApp - 0762 168 461</a>
-
-<div class="footer">
-<b>ChIFS - Learn Smarter</b><br>
-Website: https://sostenesmuyabi-ctrl.github.io/chifs/<br>
-WhatsApp: 0762 168 461<br>
-M-Pesa / Equity: MUYABI MKANJABI SOSTENES<br>
-© 2026 ChIFS
-</div>
-
-<script>
-function register(){
-let n=document.getElementById('name').value;
-let p=document.getElementById('phone').value;
-let c=document.getElementById('curriculum').value;
-let f=document.getElementById('form').value;
-let s=document.getElementById('subjects').value;
-if(!n || !p){alert('Please fill Name and WhatsApp Number');return;}
-let msg="Hello ChIFS! I want to register.\nName: "+n+"\nMy Number: "+p+"\nCurriculum: "+c+"\nForm: "+f+"\nSubjects: "+s+"\nPlease add me.";
-window.open("https://wa.me/255762168461?text="+encodeURIComponent(msg));
-}
-</script>
-
-</body>
-</html>
+<option>Cambridge
