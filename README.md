@@ -141,39 +141,54 @@ document.addEventListener('keydown', e=>{ if((e.ctrlKey||e.metaKey) && ['c','x',
 </script>
 <div style="position:fixed;bottom:5px;right:5px;background:rgba(0,0,0,0.6);color:white;padding:4px 8px;border-radius:10px;font-size:11px;z-index:9999">© ChIFS - MUYABI MKANJABI SOSTENES</div>
 </body>
-🎓 ChIFS - Learn Smarter is LIVE!
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teachers - ChIFS</title>
+<style>body{font-family:Arial;padding:15px;background:#f0f9ff;text-align:center}
+.card{background:white;padding:15px;border-radius:12px;margin:12px 0;box-shadow:0 2px 8px #ddd}
+button{background:#1e3a8a;color:white;padding:14px;border:none;border-radius:8px;width:100%;font-size:16px;margin:5px 0}
+iframe{width:100%;height:850px;border:none;border-radius:10px;background:#fff}
+.tab{background:#e0e7ff;padding:12px;border-radius:8px;font-weight:bold;margin-bottom:10px}</style>
+</head><body>
+<h1>👩🏾‍🏫 ChIFS For Teachers</h1>
+<p>Join, Add Materials, Teach Online & Earn</p>
 
-Register Here:
-https://sostenesmuyabi-ctrl.github.io/ChIFS/
+<div class="card">
+<div class="tab">1. REGISTER AS TEACHER</div>
+<p>Fill below. You will get your Teacher Code on WhatsApp within 24h.</p>
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeF5Ax4IDKTTSJlneLhY3kU9m9j4xWZGj4gWNXwTZcXFVU3QQ/viewform?embedded=true">Loading…</iframe>
+</div>
 
-Tap REGISTER NOW to fill form
-Then Pay 300 TSH NECTA / 500 TSH Cambridge
-M-Pesa: 0762 168 461
-WhatsApp: 0762 168 461
-</html>
-# ChIFS - Learn Smarter
-Physics • Chemistry • Biology • Maths
+<div class="card">
+<div class="tab" style="background:#dcfce7">2. ADD MATERIAL / RESOURCE</div>
+<p>For Approved Teachers Only. Upload PDF, Notes, Quiz, Past Paper.</p>
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc6TVs6vQIJDDUJPUGaUo2bTM5a6YChGXZHGhc65D3kPjn3xw/viewform?embedded=true">Loading…</iframe>
+</div>
 
-Website: https://sostenesmuyabi-ctrl.github.io/ChIFS/
+<div class="card">
+<div class="tab" style="background:#fee2e2">3. TEACH ONLINE LIVE</div>
+<p>Start a live class. Share link with your students.</p>
+<a href="https://meet.jit.si/ChIFS-Class" target="_blank"><button style="background:#dc2626">🎥 Start Live Class (Free - Jitsi)</button></a>
+<p>Class Link: <b>meet.jit.si/ChIFS-Class</b><br>Or use your own WhatsApp / Google Meet link.</p>
+</div>
 
-## 👩🏾‍🏫 FOR TEACHERS ONLY
+<div class="card">
+<div class="tab">✅ ALREADY REGISTERED?</div>
+<input id="tcode" placeholder="e.g. TEACHER-001" style="width:90%;padding:12px;border:1px solid #ccc;border-radius:8px">
+<button onclick="checkT()">Login As Teacher</button>
+<p id="tmsg"></p>
+</div>
 
-Teachers can Join ChIFS, Add Materials & Teach Online.
-
-**Teacher Page:** https://sostenesmuyabi-ctrl.github.io/ChIFS/teachers.html
-
-### 1. Register As Teacher
-Fill Form: https://docs.google.com/forms/d/e/1FAIpQLSeF5Ax4IDKTTSJlneLhY3kU9m9j4xWZGj4gWNXwTZcXFVU3QQ/viewform
-
-You will get Teacher Code e.g. TEACHER-001 on WhatsApp within 24h.
-
-### 2. Upload Material / Resource
-For Approved Teachers Only:
-https://docs.google.com/forms/d/e/1FAIpQLSc6TVs6vQIJDDUJPUGaUo2bTM5a6YChGXZHGhc65D3kPjn3xw/viewform
-
-Upload PDF, Notes, Quiz, Past Paper.
-
-### 3. Teach Online Live
-Live Class Link: https://meet.jit.si/ChIFS-Class
+<script>
+function checkT(){
+  let c=document.getElementById('tcode').value.trim().toUpperCase();
+  if(c.startsWith("TEACHER-")){
+    document.getElementById('tmsg').innerHTML="✅ Welcome Teacher "+c+"! Scroll up to Section 2 to Upload Material.";
+  } else {
+    document.getElementById('tmsg').innerHTML="❌ Wrong code. Register in Section 1 first.";
+  }
+}
+</script>
+</body></html>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1e3a8a">
