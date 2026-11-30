@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -104,7 +105,6 @@ function drawSim2(){y2.clearRect(0,0,c2.width,c2.height);y2.strokeStyle='white';
 <p id="quizResult" style="font-weight:bold;text-align:center"></p>
 </div>
 
-<!-- REGISTRATION - OPENS FORM DIRECTLY -->
 <div class="card" id="register" style="border:3px solid #16a34a">
 <h2>📝 REGISTER NOW - Automatic</h2>
 <p style="text-align:center">Tap the green button below. Form will open. Fill it. You will be saved automatically. Then come back and pay.</p>
@@ -116,7 +116,7 @@ function drawSim2(){y2.clearRect(0,0,c2.width,c2.height);y2.strokeStyle='white';
 
 <a class="btn" href="https://wa.me/255762168461?text=Hello%20ChIFS!%20I%20want%20to%20join.">💬 Chat On WhatsApp - 0762 168 461</a>
 
-<div class="footer"><b>ChIFS - Learn Smarter</b><br>Website: https://sostenesmuyabi-ctrl.github.io/chifs/<br>WhatsApp: 0762 168 461<br>M-Pesa: 0762 168 461 | Equity: 3012111342900 | CRDB: 10298829555<br>Name: MUYABI MKANJABI SOSTENES<br>© 2026 ChIFS - All Rights Reserved. Copying Prohibited.</div>
+<div class="footer"><b>ChIFS - Learn Smarter</b><br>Website: https://sostenesmuyabi-ctrl.github.io/ChIFS/<br>WhatsApp: 0762 168 461<br>M-Pesa: 0762 168 461 | Equity: 3012111342900 | CRDB: 10298829555<br>Name: MUYABI MKANJABI SOSTENES<br>© 2026 ChIFS - All Rights Reserved. Copying Prohibited.</div>
 
 <script>
 function paid(){let m=document.getElementById('paymethod').value;let a=document.getElementById('payamount').value;let msg="Hello ChIFS! I HAVE PAID.\nMethod: "+m+"\nAmount: "+a+"\nI will send screenshot now. Please send me materials.";window.open("https://wa.me/255762168461?text="+encodeURIComponent(msg));}
@@ -141,4 +141,13 @@ document.addEventListener('keydown', e=>{ if((e.ctrlKey||e.metaKey) && ['c','x',
 </script>
 <div style="position:fixed;bottom:5px;right:5px;background:rgba(0,0,0,0.6);color:white;padding:4px 8px;border-radius:10px;font-size:11px;z-index:9999">© ChIFS - MUYABI MKANJABI SOSTENES</div>
 </body>
+🎓 ChIFS - Learn Smarter is LIVE!
+
+Register Here:
+https://sostenesmuyabi-ctrl.github.io/ChIFS/
+
+Tap REGISTER NOW to fill form
+Then Pay 300 TSH NECTA / 500 TSH Cambridge
+M-Pesa: 0762 168 461
+WhatsApp: 0762 168 461
 </html>
