@@ -1,105 +1,123 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ChIFS - Home</title>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChIFS</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#f0f9ff;color:#111}
-header{background:#0f2a5a;color:white;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
-.logo{display:flex;align-items:center;gap:10px}.logo-circle{width:48px;height:48px;background:#facc15;color:#0f2a5a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:22px}
-.logo b{font-size:20px;line-height:1}.logo small{font-size:11px;opacity:.9}
-#menuBtn{background:#facc15;border:none;padding:12px 16px;border-radius:8px;font-size:18px;cursor:pointer;font-weight:bold;z-index:101}
-.page{display:none;padding-bottom:20px}.page.active{display:block}
-.hero{background:white;margin:15px;padding:20px;border-radius:14px;text-align:center;box-shadow:0 2px 10px #ddd}
-.hero h1{margin:5px 0;color:#0f2a5a}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 15px}
-.card{background:white;padding:16px;border-radius:12px;text-align:center;box-shadow:0 2px 8px #ddd;cursor:pointer}
-.card span{font-size:28px}
-.box{background:white;margin:15px;padding:18px;border-radius:12px;box-shadow:0 2px 8px #ddd}
+body{margin:0;font-family:Arial;background:#f0f9ff}
+header{background:#0f2a5a;color:white;padding:12px;display:flex;justify-content:space-between;align-items:center}
+#menuBtn{background:#facc15;border:none;padding:12px 16px;border-radius:8px;font-weight:bold;font-size:18px}
+.box{background:white;margin:12px;padding:16px;border-radius:12px}
+.btn{display:block;background:#0f2a5a;color:white;text-align:center;padding:14px;border-radius:10px;margin:8px 0;font-weight:bold;border:none;width:100%;font-size:16px}
+.btnY{background:#facc15;color:black}.btnG{background:#16a34a}.btnR{background:#e60000}
 input,select{width:100%;padding:12px;margin:6px 0;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
-.btn{display:block;background:#0f2a5a;color:white;text-align:center;padding:13px;border-radius:10px;text-decoration:none;margin:8px 0;font-weight:bold;border:none;width:100%;cursor:pointer;font-size:16px}
-.btn-yellow{background:#facc15;color:#111}.btn-green{background:#16a34a}.btn-red{background:#e60000}
-.free{background:#dcfce7;color:#166534;padding:10px;border-radius:8px;text-align:center;font-weight:bold}
-.lock{background:#fef3c7;padding:12px;border-radius:8px;text-align:center;font-weight:bold}
-.q{background:#f8fafc;padding:12px;border-radius:8px;margin:8px 0}
-#drawer{position:fixed;top:0;right:-100%;width:88%;max-width:360px;height:100%;background:white;box-shadow:-5px 0 20px rgba(0,0,0,.3);z-index:999;overflow-y:auto;padding:15px;transition:right .3s}
-#drawer.open{right:0!important}
-#overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;z-index:998}
-#overlay.show{display:block!important}
-.menu-item{padding:14px;border-bottom:1px solid #eee;font-weight:bold;cursor:pointer;display:flex;justify-content:space-between;background:white}
-.sub{display:none;padding:8px 10px;background:#f8fafc;border-radius:8px;margin:5px 0}
-.sub.open{display:block}.sub-sub{display:none;padding-left:12px}.sub-sub.open{display:block}
-.level{background:#e0e7ff;padding:10px;border-radius:8px;margin:6px 0;font-weight:bold;cursor:pointer}
-.subject{background:white;padding:9px;border-radius:6px;margin:4px 0;border:1px solid #ddd;cursor:pointer}
-.faq-q{background:#fff7ed;padding:12px;border-radius:8px;margin:6px 0;font-weight:bold;cursor:pointer}
-.faq-a{display:none;padding:8px;color:#444}.faq-a.open{display:block}
-.pay-box{background:white;padding:12px;border-radius:10px;margin:8px 0;border-left:5px solid #0f2a5a}
-.copyBtn{background:#facc15;border:none;padding:8px 12px;border-radius:7px;font-weight:bold;cursor:pointer;margin-top:5px}
-.nocopy{-webkit-user-select:none;user-select:none}
-.back{color:#0f2a5a;font-weight:bold;cursor:pointer}
-.welcome{background:#dcfce7;padding:12px;border-radius:8px;text-align:center;font-weight:bold}
+#drawer{position:fixed;top:0;right:-100%;width:85%;max-width:340px;height:100%;background:white;z-index:1000;overflow-y:auto;padding:15px}
+#overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.5);display:none;z-index:999}
+.mitem{padding:14px;border-bottom:1px solid #eee;font-weight:bold}
+.level{background:#e0e7ff;padding:10px;border-radius:8px;margin:6px 0;font-weight:bold}
+.subject{background:white;padding:9px;border:1px solid #ddd;border-radius:6px;margin:4px 0}
 </style></head><body>
 
-<header>
-<div class="logo"><div class="logo-circle">C</div><div><b>ChIFS</b><br><small>Cambridge • NECTA • Science</small></div></div>
-<button id="menuBtn" type="button">☰ MENU</button>
-</header>
+<header><div><b style="font-size:20px">ChIFS</b><br><small>Cambridge • NECTA • Science</small></div><button id="menuBtn" onclick="openMenu()">☰ MENU</button></header>
 
-<div id="page-home" class="page active">
-<div class="hero"><h1>Welcome to ChIFS! 👋</h1><p><b>ChIFS - Cambridge & NECTA Interactive Learning for Science</b></p><p>Learn Physics, Chemistry, Biology & Mathematics with interactive boards, live classes, past papers and resources.</p><button class="btn btn-yellow" onclick="toggleMenu()">☰ Open Menu → See All Sections</button></div>
-<div class="grid">
-<div class="card" onclick="go('about')"><span>ℹ️</span><br><b>About Us</b></div>
-<div class="card" onclick="go('reg')"><span>📝</span><br><b>Registration FREE</b></div>
-<div class="card" onclick="go('login')"><span>🔑</span><br><b>Login Daily</b></div>
-<div class="card" onclick="go('res')"><span>📚</span><br><b>Resources</b></div>
-<div class="card" onclick="go('past')"><span>📄</span><br><b>Past Papers</b></div>
-<div class="card" onclick="go('materials')"><span>📖</span><br><b>Materials</b></div>
-<div class="card" onclick="go('boards')"><span>🎨</span><br><b>Interactive Boards</b></div>
-<div class="card" onclick="go('pay')"><span>💳</span><br><b>Payment</b></div>
-</div>
-<div class="box"><h2>Why ChIFS?</h2><p>✅ Registration FREE - Register Once, Login Daily<br>✅ Cambridge + NECTA<br>✅ All Science Subjects<br>✅ Live Classes + Interactive Boards<br>✅ Past Papers<br>✅ Materials: Preview FREE, Download = PAID</p></div>
+<!-- HOME -->
+<div id="p-home">
+<div class="box" style="text-align:center"><h1>Welcome to ChIFS! 👋</h1><p><b>Cambridge & NECTA Interactive Learning for Science</b></p><p>Physics, Chemistry, Biology & Mathematics</p><button class="btn btnY" onclick="openMenu()">☰ Open Menu → See All</button></div>
+<div class="box"><button class="btn" onclick="showPage('p-about')">ℹ️ About Us</button><button class="btn" onclick="showPage('p-reg')">📝 Registration FREE</button><button class="btn" onclick="showPage('p-login')">🔑 Login Daily</button><button class="btn" onclick="showPage('p-res')">📚 Resources</button><button class="btn" onclick="showPage('p-past')">📄 Past Papers</button><button class="btn" onclick="showPage('p-materials')">📖 Materials</button><button class="btn" onclick="showPage('p-pay')">💳 Payment</button><button class="btn" onclick="showPage('p-faq')">❓ FAQ</button></div>
 </div>
 
-<div id="page-about" class="page"><div class="box"><span class="back" onclick="go('home')">← Back</span><h2>ℹ️ About Us</h2><p>ChIFS is an interactive learning platform for Cambridge and NECTA students in Tanzania and beyond. We help students master Physics, Chemistry, Biology and Mathematics.</p><p><b>Mission:</b> Make science simple, interactive and fun.</p><p><b>Registration:</b> FREE. Register once, login daily.</p></div></div>
+<!-- ABOUT -->
+<div id="p-about" style="display:none"><div class="box"><button onclick="showPage('p-home')">← Back</button><h2>ℹ️ About Us</h2><p>ChIFS helps Cambridge and NECTA students master Physics, Chemistry, Biology and Mathematics through interactive boards, live classes, resources and past papers.</p><p>Registration: FREE. Materials Download: PAID.</p></div></div>
 
-<div id="page-reg" class="page"><div class="box"><span class="back" onclick="go('home')">← Back</span><h2>📝 Registration - FREE</h2><div class="free">✅ FREE - Register Once, Login Daily</div><button class="btn" onclick="go('reg-student')">🎓 Register as Student - FREE →</button><button class="btn btn-green" onclick="go('reg-teacher')">👩🏾‍🏫 Register as Teacher - FREE →</button><button class="btn btn-yellow" onclick="go('login')">🔑 Already Registered? Login →</button></div></div>
+<!-- REG -->
+<div id="p-reg" style="display:none"><div class="box"><button onclick="showPage('p-home')">← Back</button><h2>📝 Registration - FREE</h2><button class="btn" onclick="showPage('p-regS')">🎓 Student - FREE</button><button class="btn btnG" onclick="showPage('p-regT')">👩🏾‍🏫 Teacher - FREE</button><button class="btn btnY" onclick="showPage('p-login')">🔑 Already Registered? Login</button></div></div>
 
-<div id="page-reg-student" class="page"><div class="box"><span class="back" onclick="go('reg')">← Back</span><h2>🎓 Student Registration</h2><div class="free">✅ FREE - Answer 3 Questions</div>
-<input id="s-name" placeholder="Full Name *"><input id="s-phone" placeholder="Phone / WhatsApp *">
-<select id="s-level"><option>Select Level *</option><option>Cambridge Early Years</option><option>Cambridge Primary</option><option>Cambridge Lower Secondary</option><option>Cambridge Upper Secondary - IGCSE / O Level</option><option>Cambridge Advanced</option><option>NECTA Primary</option><option>NECTA O Level</option><option>NECTA A Level</option></select>
-<select id="s-sub"><option>Select Subject *</option><option>Physics</option><option>Chemistry</option><option>Biology</option><option>Mathematics</option><option>All Science Subjects</option></select>
-<input id="s-school" placeholder="School Name">
-<div class="q"><b>Q1: Why join ChIFS?</b><select id="s-q1"><option>To pass exams</option><option>To understand science better</option><option>For live classes</option><option>For past papers</option></select></div>
-<div class="q"><b>Q2: How do you learn best?</b><select id="s-q2"><option>Live class</option><option>Reading notes</option><option>Quiz / Questions</option><option>All of them</option></select></div>
-<div class="q"><b>Q3: Hours per week?</b><select id="s-q3"><option>1-2 hours</option><option>3-5 hours</option><option>6+ hours</option></select></div>
+<div id="p-regS" style="display:none"><div class="box"><button onclick="showPage('p-reg')">← Back</button><h2>🎓 Student - FREE</h2>
+<input id="s-name" placeholder="Full Name *"><input id="s-phone" placeholder="Phone *">
+<select id="s-level"><option>Select Level</option><option>Cambridge Early Years</option><option>Cambridge Primary</option><option>Cambridge Lower Secondary</option><option>Cambridge Upper Secondary - IGCSE / O Level</option><option>Cambridge Advanced</option><option>NECTA Primary</option><option>NECTA O Level</option><option>NECTA A Level</option></select>
+<select id="s-sub"><option>Select Subject</option><option>Physics</option><option>Chemistry</option><option>Biology</option><option>Mathematics</option><option>All Science</option></select>
+<p><b>Q1 Why join?</b></p><select id="s-q1"><option>To pass exams</option><option>To understand science</option><option>For live classes</option><option>For past papers</option></select>
+<p><b>Q2 How learn best?</b></p><select id="s-q2"><option>Live class</option><option>Reading notes</option><option>Quiz</option><option>All</option></select>
+<p><b>Q3 Hours per week?</b></p><select id="s-q3"><option>1-2 hours</option><option>3-5 hours</option><option>6+ hours</option></select>
 <input id="s-pass" type="password" placeholder="Create Password *">
-<button class="btn" onclick="regStudent()">✅ Register FREE →</button><p id="s-msg"></p></div></div>
+<button class="btn" onclick="regS()">✅ Register FREE</button><p id="s-msg"></p></div></div>
 
-<div id="page-reg-teacher" class="page"><div class="box"><span class="back" onclick="go('reg')">← Back</span><h2>👩🏾‍🏫 Teacher Registration</h2><div class="free">✅ FREE - Answer 3 Questions</div>
-<input id="t-name" placeholder="Full Name *"><input id="t-phone" placeholder="Phone / WhatsApp *"><input id="t-email" placeholder="Email *">
-<select id="t-sub"><option>Select Subject *</option><option>Physics</option><option>Chemistry</option><option>Biology</option><option>Mathematics</option><option>All Science</option></select>
-<select id="t-level"><option>Select Levels *</option><option>Cambridge Only</option><option>NECTA Only</option><option>Cambridge + NECTA</option></select>
-<input id="t-exp" placeholder="Years Experience">
-<div class="q"><b>Q1: What can you teach best?</b><select id="t-q1"><option>Theory + Notes</option><option>Practical</option><option>Past Papers + Exam Tricks</option><option>All</option></select></div>
-<div class="q"><b>Q2: Can you teach Live?</b><select id="t-q2"><option>Yes, Live</option><option>Only recorded</option><option>Notes only</option></select></div>
-<div class="q"><b>Q3: Do you have materials?</b><select id="t-q3"><option>Yes, I have notes</option><option>Some</option><option>No, need ChIFS materials</option></select></div>
+<div id="p-regT" style="display:none"><div class="box"><button onclick="showPage('p-reg')">← Back</button><h2>👩🏾‍🏫 Teacher - FREE</h2>
+<input id="t-name" placeholder="Full Name *"><input id="t-phone" placeholder="Phone *">
+<select id="t-sub"><option>Select Subject</option><option>Physics</option><option>Chemistry</option><option>Biology</option><option>Mathematics</option><option>All Science</option></select>
+<p><b>Q1 What teach best?</b></p><select id="t-q1"><option>Theory</option><option>Practical</option><option>Past Papers</option><option>All</option></select>
+<p><b>Q2 Can teach Live?</b></p><select id="t-q2"><option>Yes Live</option><option>Only recorded</option><option>Notes only</option></select>
+<p><b>Q3 Have materials?</b></p><select id="t-q3"><option>Yes</option><option>Some</option><option>No</option></select>
 <input id="t-pass" type="password" placeholder="Create Password *">
-<button class="btn btn-green" onclick="regTeacher()">✅ Register FREE as Teacher →</button><p id="t-msg"></p></div></div>
+<button class="btn btnG" onclick="regT()">✅ Register FREE</button><p id="t-msg"></p></div></div>
 
-<div id="page-login" class="page"><div class="box"><span class="back" onclick="go('home')">← Back</span><h2>🔑 Login Daily</h2>
-<p>Login with Phone + Password you used when you registered.</p>
-<input id="l-phone" placeholder="Phone e.g. 076...">
-<input id="l-pass" type="password" placeholder="Password">
-<button class="btn" onclick="doLogin()">🔑 Login →</button>
-<p id="l-msg"></p>
-<div id="l-welcome" style="display:none" class="welcome"></div>
-<p>Not registered? <b style="color:#0f2a5a;cursor:pointer" onclick="go('reg')">Register FREE here</b></p>
-<button class="btn btn-red" id="logoutBtn" style="display:none" onclick="doLogout()">🚪 Logout</button>
+<!-- LOGIN -->
+<div id="p-login" style="display:none"><div class="box"><button onclick="showPage('p-home')">← Back</button><h2>🔑 Login Daily</h2>
+<input id="l-phone" placeholder="Phone"><input id="l-pass" type="password" placeholder="Password">
+<button class="btn" onclick="doLogin()">🔑 Login</button><p id="l-msg"></p>
+<div id="l-welcome" style="display:none;background:#dcfce7;padding:12px;border-radius:8px"></div>
+<button class="btn btnR" id="logoutBtn" style="display:none" onclick="doLogout()">Logout</button>
+<p>Not registered? <b onclick="showPage('p-reg')">Register FREE</b></p></div></div>
+
+<!-- RESOURCES -->
+<div id="p-res" style="display:none"><div class="box"><button onclick="showPage('p-home')">← Back</button><h2>📚 Resources</h2>
+<b>🔵 CAMBRIDGE</b>
+<div class="level">Early Years</div><div class="subject" onclick="showPage('p-materials')">⚛️ Physics</div><div class="subject" onclick="showPage('p-materials')">🧪 Chemistry</div><div class="subject" onclick="showPage('p-materials')">🧬 Biology</div><div class="subject" onclick="showPage('p-materials')">➗ Mathematics</div>
+<div class="level">Cambridge Primary</div><div class="subject" onclick="showPage('p-materials')">⚛️ Physics</div><div class="subject" onclick="showPage('p-materials')">🧪 Chemistry</div><div class="subject" onclick="showPage('p-materials')">🧬 Biology</div><div class="subject" onclick="showPage('p-materials')">➗ Mathematics</div>
+<div class="level">Cambridge Lower Secondary</div><div class="subject" onclick="showPage('p-materials')">⚛️ Physics</div><div class="subject" onclick="showPage('p-materials')">🧪 Chemistry</div><div class="subject" onclick="showPage('p-materials')">🧬 Biology</div><div class="subject" onclick="showPage('p-materials')">➗ Mathematics</div>
+<div class="level">Cambridge Upper Secondary - IGCSE / O Level</div><div class="subject" onclick="showPage('p-materials')">⚛️ Physics 0625</div><div class="subject" onclick="showPage('p-materials')">🧪 Chemistry 0620</div><div class="subject" onclick="showPage('p-materials')">🧬 Biology 0610</div><div class="subject" onclick="showPage('p-materials')">➗ Mathematics 0580</div>
+<div class="level">Cambridge Advanced</div><div class="subject" onclick="showPage('p-materials')">⚛️ Physics 9702</div><div class="subject" onclick="showPage('p-materials')">🧪 Chemistry 9701</div><div class="subject" onclick="showPage('p-materials')">🧬 Biology 9700</div><div class="subject" onclick="showPage('p-materials')">➗ Mathematics 9709</div>
+<br><b>🟢 NECTA</b>
+<div class="level">NECTA Primary</div><div class="subject" onclick="showPage('p-materials')">⚛️ Physics / Science</div><div class="subject" onclick="showPage('p-materials')">🧪 Chemistry / Science</div><div class="subject" onclick="showPage('p-materials')">🧬 Biology / Science</div><div class="subject" onclick="showPage('p-materials')">➗ Mathematics</div>
+<div class="level">NECTA O Level</div><div class="subject" onclick="showPage('p-materials')">⚛️ Physics</div><div class="subject" onclick="showPage('p-materials')">🧪 Chemistry</div><div class="subject" onclick="showPage('p-materials')">🧬 Biology</div><div class="subject" onclick="showPage('p-materials')">➗ Mathematics</div>
+<div class="level">NECTA A Level</div><div class="subject" onclick="showPage('p-materials')">⚛️ Physics</div><div class="subject" onclick="showPage('p-materials')">🧪 Chemistry</div><div class="subject" onclick="showPage('p-materials')">🧬 Biology</div><div class="subject" onclick="showPage('p-materials')">➗ Mathematics</div>
 </div></div>
 
-<div id="page-res" class="page"><div class="box"><span class="back" onclick="go('home')">← Back</span><h2>📚 Resources - Cambridge & NECTA</h2>
-<b>🔵 CAMBRIDGE</b>
-<div class="level" onclick="toggleSub('cam-early')">Early Years ▼</div><div id="cam-early" class="sub-sub"><div class="subject" onclick="go('materials')">⚛️ Physics</div><div class="subject" onclick="go('materials')">🧪 Chemistry</div><div class="subject" onclick="go('materials')">🧬 Biology</div><div class="subject" onclick="go('materials')">➗ Mathematics</div></div>
-<div class="level" onclick="toggleSub('cam-primary')">Cambridge Primary ▼</div><div id="cam-primary" class="sub-sub"><div class="subject" onclick="go('materials')">⚛️ Physics</div><div class="subject" onclick="go('materials')">🧪 Chemistry</div><div class="subject" onclick="go('materials')">🧬 Biology</div><div class="subject" onclick="go('materials')">➗ Mathematics</div></div>
-<div class="level" onclick="toggleSub('cam-lower')">Cambridge Lower Secondary ▼</div><div id="cam-lower" class="sub-sub"><div class="subject" onclick="go('materials')">⚛️ Physics</div><div class="subject" onclick="go('materials')">🧪 Chemistry</div><div class="subject" onclick="go('materials')">🧬 Biology</div><div class="subject" onclick="go('materials')">➗ Mathematics</div></div>
-<div class="level" onclick="toggleSub('cam-igcse')">Cambridge Upper Secondary - IGCSE / O Level ▼</div><div id="cam-igcse" class="sub-sub"><div class="subject" onclick="go('materials')">⚛️ Physics - 0625</div><div class="subject" onclick="go('materials')">🧪 Chemistry - 0620</div><div class="subject" onclick="go('materials')">🧬 Biology - 0610</div><div class="subject" onclick="go('materials')">➗ Mathematics - 0580</div></div>
-<div class="level" onclick="toggleSub('cam-adv')">Cambridge Advanced ▼</div><div id="cam-adv" class="sub-sub"><div class="subject"
+<!-- PAST -->
+<div id="p-past" style="display:none"><div class="box"><button onclick="showPage('p-home')">← Back</button><h2>📄 Past Papers</h2><p>Preview FREE. Download = PAID.</p></div>
+<div class="box"><h3>🔵 Cambridge Physics 0625 - 2023</h3><p>Preview Q1... Q2... Locked.</p><button class="btn btnR" onclick="payNow('Cambridge Physics')">💳 Pay to Download</button></div>
+<div class="box"><h3>🟢 NECTA Physics O Level - 2023</h3><p>Preview Q1... Q2... Locked.</p><button class="btn btnR" onclick="payNow('NECTA Physics')">💳 Pay to Download</button></div></div>
+
+<!-- MATERIALS -->
+<div id="p-materials" style="display:none"><div class="box"><button onclick="showPage('p-home')">← Back</button><h2>📖 Materials</h2><p>🔒 Preview FREE - Download = PAID - Copy Disabled</p></div>
+<div class="box"><h3>⚛️ Physics - Forces</h3><p>Force = Mass x Acceleration. Example: 2kg x 3 = 6N. Preview only...</p><button class="btn btnR" onclick="payNow('Physics Forces')">💳 Pay to Download</button></div>
+<div class="box"><h3>🧪 Chemistry - Acids</h3><p>Acid produces H+ ions. Example HCl, H2SO4. Preview only...</p><button class="btn btnR" onclick="payNow('Chemistry Acids')">💳 Pay to Download</button></div>
+<div class="box"><h3>➗ Maths - Area & Perimeter</h3><p>Area = L x W. Perimeter = 2(L+W). Preview only...</p><button class="btn btnR" onclick="payNow('Maths Area')">💳 Pay to Download</button></div></div>
+
+<!-- PAY -->
+<div id="p-pay" style="display:none"><div class="box"><button onclick="showPage('p-home')">← Back</button><h2>💳 Payment</h2>
+<p><b>M-PESA:</b> 0762168461<br>Name: MUYABI MKANJABI SOSTENES</p>
+<p><b>CRDB:</b> 10298829555<br>Name: MUYABI MKANJABI SOSTENES</p>
+<p><b>EQUITY:</b> 3012111342900<br>Name: MUYABI MKANJABI SOSTENES</p>
+<p>After paying, send receipt on WhatsApp 0762168461</p></div></div>
+
+<!-- FAQ -->
+<div id="p-faq" style="display:none"><div class="box"><button onclick="showPage('p-home')">← Back</button><h2>❓ FAQ</h2><p><b>Is registration free?</b><br>Yes, FREE for Students & Teachers.</p><p><b>How to login daily?</b><br>Menu → Login → Phone + Password.</p><p><b>How to pay?</b><br>M-Pesa 0762168461 / CRDB 10298829555 / Equity 3012111342900. Name: MUYABI MKANJABI SOSTENES</p></div></div>
+
+<!-- MENU -->
+<div id="overlay" onclick="closeMenu()"></div>
+<div id="drawer">
+<button style="float:right;padding:8px 12px" onclick="closeMenu()">✕ Close</button>
+<h2>☰ ChIFS Menu</h2>
+<div class="mitem" onclick="goMenu('p-about')">ℹ️ About Us ›</div>
+<div class="mitem" onclick="goMenu('p-reg')">📝 Registration - FREE ›</div>
+<div class="mitem" onclick="goMenu('p-login')">🔑 Login ›</div>
+<div class="mitem" onclick="goMenu('p-res')">📚 Resources ›</div>
+<div class="mitem" onclick="goMenu('p-past')">📄 Past Papers ›</div>
+<div class="mitem" onclick="goMenu('p-materials')">📖 Materials ›</div>
+<div class="mitem" onclick="goMenu('p-pay')">💳 Payment ›</div>
+<div class="mitem" onclick="goMenu('p-faq')">❓ FAQ ›</div>
+</div>
+
+<script>
+function hideAll(){var ids=['p-home','p-about','p-reg','p-regS','p-regT','p-login','p-res','p-past','p-materials','p-pay','p-faq'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el)el.style.display='none';}}
+function showPage(id){hideAll();var el=document.getElementById(id);if(el)el.style.display='block';window.scrollTo(0,0);}
+function openMenu(){document.getElementById('drawer').style.right='0';document.getElementById('overlay').style.display='block';}
+function closeMenu(){document.getElementById('drawer').style.right='-100%';document.getElementById('overlay').style.display='none';}
+function goMenu(id){closeMenu();showPage(id);}
+function payNow(item){alert('Pay for '+item+'\nM-Pesa: 0762168461\nCRDB: 10298829555\nEquity: 3012111342900\nName: MUYABI MKANJABI SOSTENES');window.open('https://wa.me/255762168461?text='+encodeURIComponent('Hello ChIFS, I paid for '+item));}
+function saveUser(phone,pass,name,type){try{var users=JSON.parse(localStorage.getItem('chifs_users')||'[]');users=users.filter(function(u){return u.phone!==phone});users.push({phone:phone,pass:pass,name:name,type:type});localStorage.setItem('chifs_users',JSON.stringify(users));localStorage.setItem('chifs_current',JSON.stringify({phone:phone,name:name,type:type}));}catch(e){}}
+function regS(){var n=document.getElementById('s-name').value;var p=document.getElementById('s-phone').value;var pw=document.getElementById('s-pass').value;if(!n||!p||!pw){document.getElementById('s-msg').innerHTML='Fill Name, Phone, Password';return;}saveUser(p,pw,n,'Student');window.open('https://wa.me/255762168461?text='+encodeURIComponent('NEW STUDENT FREE Name:'+n+' Phone:'+p));document.getElementById('s-msg').innerHTML='✅ Registered! Now Login daily.';}
+function regT(){var n=document.getElementById('t-name').value;var p=document.getElementById('t-phone').value;var pw=document.getElementById('t-pass').value;if(!n||!p||!pw){document.getElementById('t-msg').innerHTML='Fill Name, Phone, Password';return;}saveUser(p,pw,n,'Teacher');window.open('https://wa.me/255762168461?text='+encodeURIComponent('NEW TEACHER FREE Name:'+n+' Phone:'+p));document.getElementById('t-msg').innerHTML='✅ Registered! Now Login daily.';}
+function doLogin(){var p=document.getElementById('l-phone').value;var pw=document.getElementById('l-pass').value;var users=[];try{users=JSON.parse(localStorage.getItem('chifs_users')||'[]');}catch(e){}var found=null;for(var i=0;i<users.length;i++){if(users[i].phone===p && users[i].pass===pw){found=users[i];}}if(found){localStorage.setItem('chifs_current',JSON.stringify(found));document.getElementById('l-msg').innerHTML='✅ Welcome back '+found.name;document.getElementById('l-welcome').style.display='block';document.getElementById('l-welcome').innerHTML='👋 Hello '+found.name+' ('+found.type+') You are logged in.';document.getElementById('logoutBtn').style.display='block';}else{document.getElementById('l-msg').innerHTML='❌ Wrong Phone or Password';}}
+function doLogout(){localStorage.removeItem('chifs_current');document.getElementById('l-welcome').style.display='none';document.getElementById('logoutBtn').style.display='none';document.getElementById('l-msg').innerHTML='Logged out';}
+</script>
+</body></html>
