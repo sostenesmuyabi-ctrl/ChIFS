@@ -60,4 +60,73 @@ header{background:#0f2a5a;color:white;padding:12px 15px;display:flex;justify-con
 <h2 style="color:#0f2a5a">☰ ChIFS Menu</h2>
 
 <div class="menu-item" onclick="toggleSub('m-about')">ℹ️ About Us <span>▼</span></div>
-<div id="m-about" class="sub"><p>ChIFS is an interactive learning platform for Cambridge and NECTA students in Tanzania and beyond.
+<div id="m-about" class="sub"><p>ChIFS is an interactive learning platform for Cambridge and NECTA students in Tanzania and beyond. We help students master Physics, Chemistry, Biology and Mathematics through interactive boards, live classes, resources and past papers.</p><p><b>Our Mission:</b> Make science simple, interactive and fun.</p></div>
+
+<div class="menu-item" onclick="toggleSub('m-reg')">📝 Registration <span>▼</span></div>
+<div id="m-reg" class="sub">
+<a href="register-student.html">🎓 Register as Student</a>
+<a href="register-teacher.html">👩🏾‍🏫 Register as Teacher</a>
+<a href="login.html">🔑 Login</a>
+</div>
+
+<div class="menu-item" onclick="toggleSub('m-res')">📚 Resources - Cambridge & NECTA <span>▼</span></div>
+<div id="m-res" class="sub">
+<b>🔵 CAMBRIDGE</b>
+<div class="level" onclick="toggleSub('cam-early')">Early Years ▼</div>
+<div id="cam-early" class="sub-sub"><div class="subject">⚛️ Physics</div><div class="subject">🧪 Chemistry</div><div class="subject">🧬 Biology</div><div class="subject">➗ Mathematics</div></div>
+<div class="level" onclick="toggleSub('cam-primary')">Cambridge Primary ▼</div>
+<div id="cam-primary" class="sub-sub"><div class="subject">⚛️ Physics</div><div class="subject">🧪 Chemistry</div><div class="subject">🧬 Biology</div><div class="subject">➗ Mathematics</div></div>
+<div class="level" onclick="toggleSub('cam-lower')">Cambridge Lower Secondary ▼</div>
+<div id="cam-lower" class="sub-sub"><div class="subject">⚛️ Physics</div><div class="subject">🧪 Chemistry</div><div class="subject">🧬 Biology</div><div class="subject">➗ Mathematics</div></div>
+<div class="level" onclick="toggleSub('cam-igcse')">Cambridge Upper Secondary - IGCSE / O Level ▼</div>
+<div id="cam-igcse" class="sub-sub"><div class="subject">⚛️ Physics - 0625</div><div class="subject">🧪 Chemistry - 0620</div><div class="subject">🧬 Biology - 0610</div><div class="subject">➗ Mathematics - 0580</div></div>
+<div class="level" onclick="toggleSub('cam-adv')">Cambridge Advanced ▼</div>
+<div id="cam-adv" class="sub-sub"><div class="subject">⚛️ Physics - 9702</div><div class="subject">🧪 Chemistry - 9701</div><div class="subject">🧬 Biology - 9700</div><div class="subject">➗ Mathematics - 9709</div></div>
+<br><b>🟢 NECTA</b>
+<div class="level" onclick="toggleSub('necta-prim')">NECTA Primary ▼</div>
+<div id="necta-prim" class="sub-sub"><div class="subject">⚛️ Physics / Science</div><div class="subject">🧪 Chemistry / Science</div><div class="subject">🧬 Biology / Science</div><div class="subject">➗ Mathematics</div></div>
+<div class="level" onclick="toggleSub('necta-o')">NECTA O Level ▼</div>
+<div id="necta-o" class="sub-sub"><div class="subject">⚛️ Physics</div><div class="subject">🧪 Chemistry</div><div class="subject">🧬 Biology</div><div class="subject">➗ Mathematics</div></div>
+<div class="level" onclick="toggleSub('necta-a')">NECTA A Level ▼</div>
+<div id="necta-a" class="sub-sub"><div class="subject">⚛️ Physics</div><div class="subject">🧪 Chemistry</div><div class="subject">🧬 Biology</div><div class="subject">➗ Mathematics</div></div>
+</div>
+
+<div class="menu-item" onclick="toggleSub('m-past')">📄 Past Papers <span>▼</span></div>
+<div id="m-past" class="sub">
+<a href="past-cambridge.html">🔵 Past Papers - Cambridge</a>
+<a href="past-necta.html">🟢 Past Papers - NECTA</a>
+<p style="font-size:13px;color:#555">Select Year, Subject, Paper 1 / 2 / 3 / 4 with Marking Scheme</p>
+</div>
+
+<div class="menu-item" onclick="toggleSub('m-boards')">🎨 Interactive Boards & Live Class <span>▼</span></div>
+<div id="m-boards" class="sub">
+<a href="interactive-board.html">🎨 Interactive Boards</a>
+<a href="live-class.html">📹 Live Class Boards</a>
+<a href="calculator.html">🧮 Area / Perimeter Calculator</a>
+</div>
+
+<div class="menu-item" onclick="toggleSub('m-pay')">💳 Payment Methods <span>▼</span></div>
+<div id="m-pay" class="sub">
+<p>Pay for Registration / Monthly / Live Class. After paying, send screenshot on WhatsApp: <b>0762168461</b></p>
+<div class="pay-box" style="border-left-color:#e60000"><b>📱 M-PESA</b><br>Number: <b>0762168461</b><br>Name: MUYABI MKANJABI SOSTENES<br><button class="copyBtn" onclick="copyText('0762168461')">📋 Copy M-Pesa Number</button></div>
+<div class="pay-box"><b>🏦 CRDB BANK</b><br>Account: <b>10298829555</b><br>Name: MUYABI MKANJABI SOSTENES<br><button class="copyBtn" onclick="copyText('10298829555')">📋 Copy CRDB Account</button></div>
+<div class="pay-box" style="border-left-color:#7c3aed"><b>🏦 EQUITY BANK</b><br>Account: <b>3012111342900</b><br>Name: MUYABI MKANJABI SOSTENES<br><button class="copyBtn" onclick="copyText('3012111342900')">📋 Copy Equity Account</button></div>
+</div>
+
+<div class="menu-item" onclick="toggleSub('m-faq')">❓ FAQ <span>▼</span></div>
+<div id="m-faq" class="sub">
+<div class="faq-q" onclick="toggleSub('faq1')">How do I register? ▼</div><div id="faq1" class="faq-a">Tap Menu → Registration → Student or Teacher, fill form.</div>
+<div class="faq-q" onclick="toggleSub('faq2')">How do I pay? ▼</div><div id="faq2" class="faq-a">Use M-Pesa 0762168461 or CRDB 10298829555 or Equity 3012111342900. Name: MUYABI MKANJABI SOSTENES.</div>
+<div class="faq-q" onclick="toggleSub('faq3')">Can I join live class? ▼</div><div id="faq3" class="faq-a">Yes, tap Menu → Live Class Boards after registration.</div>
+<div class="faq-q" onclick="toggleSub('faq4')">Do you have past papers? ▼</div><div id="faq4" class="faq-a">Yes, for both Cambridge and NECTA, with marking schemes.</div>
+</div>
+
+</div>
+
+<script>
+function toggleMenu(){document.getElementById('drawer').classList.toggle('open');document.getElementById('overlay').classList.toggle('show')}
+function toggleSub(id){document.getElementById(id).classList.toggle('open')}
+function openMenuTo(id){toggleMenu(); setTimeout(()=>{toggleSub('m-'+id)},400)}
+function copyText(t){navigator.clipboard.writeText(t);alert('Copied: '+t)}
+</script>
+</body></html>
